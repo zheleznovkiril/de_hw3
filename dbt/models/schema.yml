@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: posts_by_user
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+      - name: post_count
+        data_tests: [not_null]
+      - name: body_chars
+        data_tests: [not_null]
